@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Garage - Raw WebGL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- The 3D picture is drawn into this one canvas. -->
+  <canvas id="gl"></canvas>
+
+  <!-- One row per part: the part's name, then a button for each direction.
+       data-joint is the value it changes in script.js, data-dir is the way. -->
+  <div id="buttons">
+    <span>Gate</span>
+    <button data-joint="gate" data-dir="1">open</button>
+    <button data-joint="gate" data-dir="-1">close</button>
+
+    <span>Car</span>
+    <button data-joint="car" data-dir="1">forward</button>
+    <button data-joint="car" data-dir="-1">back</button>
+
+    <span>Lift</span>
+    <button data-joint="lift" data-dir="1">up</button>
+    <button data-joint="lift" data-dir="-1">down</button>
+
+    <button id="reset">Reset</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
